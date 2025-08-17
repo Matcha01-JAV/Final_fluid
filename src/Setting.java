@@ -1,0 +1,27 @@
+import java.awt.*;
+
+// คลาสสำหรับเก็บค่าคงที่ต่างๆ เช่น สีและฟอนต์
+// ช่วยให้โค้ดหลักสะอาดขึ้นและแก้ไขค่าต่างๆ ได้ง่าย
+public class Setting {
+    public  static Double Fluid  = 2500.0;
+    public  static final int Top  = 200;
+    public  static final int CellSize  = 150;
+
+
+    public static final Color PRIMARY_COLOR = new Color(95, 169, 241);
+    public static final Color SECONDARY_COLOR = new Color(138, 193, 230);
+    public static final Color ACCENT_COLOR = new Color(138, 211, 227);
+    public static final Color TEXT_COLOR = new Color(0, 0, 0);
+    public static final Color FILE_COLOR = new Color(76, 98, 255);
+
+    public static final Color NO_GAS_COLOR  = new Color(255,  69,  0);    // Red-Orange สดและเด่นขึ้น
+    public static final Color LOW_GAS_COLOR = new Color(255, 215,  0);    // Gold เหลืองสดชัด
+    public static final Color HIGH_GAS_COLOR= new Color(144, 238,  0);    // LawnGreen เขียวสดใส
+    public static final Color NO_DATA = new Color(156, 148, 148);
+
+
+    public static final Font TITLE_FONT = new Font("Segoe UI", Font.BOLD, 28);
+    public static final Font SUB_FONT = new Font("Segoe UI", Font.BOLD, 16);
+    public static final Font MAIN_FONT = new Font("Segoe UI", Font.PLAIN, 14);
+
+}
